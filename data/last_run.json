@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "etf_data": {
     "IVV": {
-      "price": 75.43,
+      "price": 74.99,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 11.411485198773766,
+      "vol_1y": 11.430813289713868,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -95.6,
       "curr_drawdown": NaN,
-      "from_high": -0.15883520847119834
+      "from_high": -0.14647137150465972
     },
     "FANG": {
-      "price": 37.56,
+      "price": 37.24,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 23.465054956839115,
+      "vol_1y": 23.492293655499793,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -42.1,
       "curr_drawdown": NaN,
-      "from_high": -2.9457364341085284
+      "from_high": -3.772609819121449
     },
     "VAS": {
-      "price": 110.23,
+      "price": 111.32,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 13.015150136234224,
+      "vol_1y": 12.995185431023854,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -35.8,
       "curr_drawdown": NaN,
-      "from_high": -4.256058368800479
+      "from_high": -3.3093025275775236
     },
     "QAU": {
-      "price": 26.9,
+      "price": 26.8,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 30.085071541974894,
+      "vol_1y": 30.074612957219866,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -42.7,
       "curr_drawdown": NaN,
-      "from_high": -39.53697460103395
+      "from_high": -39.76174421218251
     },
     "GOLD": {
-      "price": 50.7,
+      "price": 50.44,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 26.282209481500562,
+      "vol_1y": 26.29896225083508,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -91.6,
       "curr_drawdown": NaN,
-      "from_high": -30.280528052805277
+      "from_high": -30.63806380638064
     },
     "VGS": {
-      "price": 167.72,
+      "price": 166.91,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 11.029685731561854,
+      "vol_1y": 11.049983621225238,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -23.4,
       "curr_drawdown": NaN,
-      "from_high": -0.08935485792577928
+      "from_high": -0.13760918990067594
     },
     "NDQ": {
-      "price": 62.33,
+      "price": 61.43,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 18.046538289256926,
+      "vol_1y": 18.073430638196065,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -30.8,
       "curr_drawdown": NaN,
-      "from_high": -4.372506903958282
+      "from_high": -5.753298557839838
     },
     "SEMI": {
-      "price": 31.95,
+      "price": 31.04,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 44.87869050137838,
+      "vol_1y": 44.965591252841605,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -38.9,
       "curr_drawdown": NaN,
-      "from_high": -33.131017161992474
+      "from_high": -35.03557974047719
     },
     "HACK": {
-      "price": 23.2,
+      "price": 23.06,
       "one_yr_ret": NaN,
       "ytd_ret": NaN,
-      "vol_1y": 34.356706615104656,
+      "vol_1y": 34.422796806401074,
       "sharpe_1y": NaN,
       "sortino_1y": NaN,
       "max_drawdown": -28.4,
       "curr_drawdown": NaN,
-      "from_high": -0.9816474605207018
+      "from_high": -0.38876889848812035
     }
   },
   "verdicts": {
